@@ -1,4 +1,4 @@
-# 
+# Free AI Job Application Bot templates. Featuring chatbot-integration and image-recognition — optimized for maximum performance.
 
 
 
